@@ -36,20 +36,20 @@ A análise foi dividida em três partes para responder à pergunta principal.
 * **Pergunta:** Onde está a maior competição?
 * **Insight:** "Indie", "Action" e "Casual" dominam a plataforma, respondendo pela vasta maioria dos jogos disponíveis.
 
-![Gráfico de Frequência de Gêneros](images/grafico_01_frequencia.png)
+![Gráfico de Frequência de Gêneros](images/grafico01-freq.png)
 
 ### 2: Satisfação do jogador (Quais gêneros tem maior proporção de avaliações positivas?)
 
 * **Insight:** Após filtrar por gêneros com volume estatístico relevante (usando `HAVING COUNT > 100`), "Casual", "Indie" e "Adventure" são os gêneros com as maiores taxas de aprovação média, mostrando que, apesar da saturação, eles entregam qualidade.
 
-![Gráfico de Qualidade Média](images/grafico_02_qualidade.png)
+![Gráfico de Qualidade Média](images/grafico02-av.png)
 
 ### 3: Valor percebido (Qual o preço dos gêneros?)
 
 * **Pergunta:** Qual o perfil de preço de um gênero?
 * **Insight:** Para evitar outliers, foi usado um Boxplot para analisar a mediana. Gêneros como "Sports" e "Action" têm um preço mediano significativamente mais alto, enquanto "Indie" e "Casual" se concentram na faixa de preço mais baixa.
 
-![Gráfico de Distribuição de Preços](images/grafico_03_preco_boxplot.png)
+![Gráfico de Distribuição de Preços](images/grafico03-preco.png)
 
 ## Conclusão:
 
@@ -59,7 +59,7 @@ O gráfico final (um Scatter Plot) une as três análises e responde à nossa pe
 * **Eixo X:** Valor (Preço Mediano)
 * **Tamanho da Bolha:** Saturação (Volume de Jogos)
 
-![Gráfico de Dispersão Final](images/grafico_04_final_scatter.png)
+![Gráfico de Dispersão Final](images/grafico04-conclusao.png)
 
 ### Insights Finais:
 1.  **Mercado de Custo-Benefício (Topo-Esquerda):** "Casual" e "Indie" são os pilares da Steam. São baratos, têm um volume gigantesco e as maiores taxas de aprovação média.
