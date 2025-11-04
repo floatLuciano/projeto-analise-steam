@@ -36,7 +36,7 @@ A análise foi dividida em três partes para responder à pergunta principal.
 * **Pergunta:** Onde está a maior competição?
 * **Insight:** "Indie", "Action" e "Casual" dominam a plataforma, respondendo pela vasta maioria dos jogos disponíveis.
 
-![Gráfico de Frequência de Gêneros](images/grafico01-freq.png)
+![Gráfico de Frequência de Gêneros](images/grafico01-frequencia.png)
 
 ### 2: Satisfação do jogador (Quais gêneros tem maior proporção de avaliações positivas?)
 
